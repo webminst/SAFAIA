@@ -1,0 +1,6 @@
+{
+  "name": "Avaliador IA de Questões Dissertativas",
+  "description": "Sistema de avaliação pedagógica assistido por IA com rubrica explicita de critérios, calibração humano vs IA e diagnósticos pedagógicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
